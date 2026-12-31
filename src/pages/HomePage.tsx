@@ -68,7 +68,7 @@ export default function HomePage() {
               imageAlt: "Close-up view of man at barbershop"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/thoughtful-bearded-hipster-male-violet-jacket-grey-vignette-background_613910-1946.jpg",
+              imageSrc: "https://images.pexels.com/photos/7697226/pexels-photo-7697226.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=7697226",
               imageAlt: "Thoughtful bearded hipster male in a violet jacket on grey vignette background."
             }
           ]}
